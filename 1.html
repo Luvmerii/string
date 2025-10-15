@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1</title>
+    <script>
+    let A = "CAT";
+    let B = "cat";
+    A = A.toLowerCase();
+    B = B.toLowerCase();
+
+    if (A.length !== B.length) {
+       console.log("false");
+    } else {
+    let anagram = true;
+
+    for (let i = 0; i < A.length; i++) {
+        let letter = A[i];
+        let index = B.indexOf(letter);
+
+        if (index == -1) {
+            anagram = false;
+            break;
+        } else {
+            B = B.slice(0, index) + B.slice(index + 1);
+        }
+    }
+
+    console.log(anagram ? "true" : "false");
+}
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

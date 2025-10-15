@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3</title>
+    <script>
+        let str = 'i love cat!';
+        let newStr = str.toLowerCase().replace(/[^a-z0-9]/g, '');
+        let arr = newStr.split('');
+        let reversedArr = arr.slice().reverse();
+
+        let palindrome = true;
+        for (let i = 0; i < arr.length; i++) {
+          if (arr[i] !== reversedArr[i]) {
+            palindrome = false;
+            break;
+        }
+    }
+    console.log(palindrome);
+
+    </script>
+</head>
+<body>
+</body>
+</html>

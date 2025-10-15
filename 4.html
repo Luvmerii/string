@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4</title>
+</head>
+<body>
+<script>
+let table = '<table border="1">';
+
+let count = 0;
+for (let i = 0; i < 3; i++) { 
+    table += '<tr>';
+    for (let j = 0; j < 3; j++) {
+        table += '<td style="text-align:right;">' + count + '</td>';
+        count++;
+    }
+    table += '</tr>';
+}
+
+table += '</table>';
+
+document.write(table);
+</script>
+</body>
+</html>
